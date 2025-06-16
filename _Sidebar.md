@@ -4,4 +4,4 @@
 
 ## Docs
 
-* [Schema](Yuting-H/Stock-Trading-Sim/wiki/Firestore-Schema)
+* [Schema](/Stock-Trading-Sim/wiki/Firestore-Schema)
