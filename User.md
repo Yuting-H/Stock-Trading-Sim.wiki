@@ -5,7 +5,12 @@
   "displayName": "string"
   "balance": number
   "holdings": {
-    {stock}
+    {
+      stock: ...
+    },
+    {
+      stock: ...
+    }, ...
   }
 }
 
