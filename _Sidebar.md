@@ -4,4 +4,4 @@
 
 ## Docs
 
-* [Schema](/_pages/Schema)
+* [Schema](/wiki/Firebase-Schema)
