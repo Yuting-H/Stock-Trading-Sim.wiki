@@ -6,5 +6,5 @@
 * [Requirements](/Yuting-H/Stock-Trading-Sim/wiki/Requirements)
 
 ### Firestore Schema
-* [Stock](/Yuting-H/Stock-Trading-Sim/wiki/Stocks)
-* [User](/Yuting-H/Stock-Trading-Sim/wiki/Users)
+* [Stocks](/Yuting-H/Stock-Trading-Sim/wiki/Stocks)
+* [Users](/Yuting-H/Stock-Trading-Sim/wiki/Users)
